@@ -1,0 +1,7 @@
+openai_topic_name,topic_id,borough,proposal_count,share_of_topic
+Urban Greening & Sustainability,1,Brooklyn,2,0.6667
+Urban Greening & Sustainability,1,Staten Island,1,0.3333
+Pedestrian Safety Infrastructure,2,Bronx,2,0.5000
+Pedestrian Safety Infrastructure,2,Manhattan,2,0.5000
+Youth STEM & Learning,3,Queens,2,0.6667
+Youth STEM & Learning,3,Brooklyn,1,0.3333

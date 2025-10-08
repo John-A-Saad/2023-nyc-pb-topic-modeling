@@ -1,0 +1,10 @@
+topic_id,openai_topic_name,rank_within_topic,proposal_id,title,borough,neighborhood,probabilities,tags,audience
+1,Urban Greening & Sustainability,1,1001,Community Garden Expansion,Brooklyn,Bedford-Stuyvesant,0.92,"environment;community",Residents
+1,Urban Greening & Sustainability,2,1004,Street Tree Stewardship,Brooklyn,Crown Heights,0.85,"environment;community",Residents
+1,Urban Greening & Sustainability,3,1008,Climate Ready Workshops,Staten Island,St. George,0.78,"environment;education",Seniors
+2,Pedestrian Safety Infrastructure,1,1005,Safe Routes to School,Bronx,South Bronx,0.91,"transportation;youth",Families
+2,Pedestrian Safety Infrastructure,2,1002,Safer Crosswalks Initiative,Manhattan,Harlem,0.87,"transportation;safety",Families
+2,Pedestrian Safety Infrastructure,3,1010,Accessible Bus Stops,Bronx,Highbridge,0.83,"transportation;equity",Seniors
+3,Youth STEM & Learning,1,1003,After-School Tech Lab,Queens,Astoria,0.95,"education;youth",Youth
+3,Youth STEM & Learning,2,1009,Library Maker Corner,Brooklyn,Sunset Park,0.88,"education;youth",Youth
+3,Youth STEM & Learning,3,1006,Community Wi-Fi Hubs,Queens,Jackson Heights,0.82,"technology;equity",Residents
